@@ -7,7 +7,7 @@
 > `3D/app/<meshId>` — followMesh nejdřív zkusí stáhnout hotové soubory);
 > mesh soubory se jmenují podle node id; unload modelu zatím ručně
 > (restart služby), auto-unload odloženo.
-> Týká se repa `/Volumes/YOTTA/Dev/Ol1nLLM` (Flutter appka, v1.2.4)
+> Týká se repa `$DEV_ROOT/Ol1nLLM` (Flutter appka, v1.2.4)
 > a ComfyUI na SPARKu. Uloženo sem do Prompts/ na přání — k tématu se
 > vracíme později.
 
