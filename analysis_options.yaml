@@ -14,6 +14,14 @@ analyzer:
     # Freezed puts @JsonKey on constructor parameters by design; the analyzer
     # flags it as invalid_annotation_target but json_serializable reads it fine.
     invalid_annotation_target: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
 
 linter:
   # The lint rules applied to this project can be customized in the
